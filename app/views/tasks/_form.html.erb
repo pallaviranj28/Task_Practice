@@ -1,0 +1,22 @@
+<%= form_with(model: task) do |form| %>
+
+  <div>
+    <%= form.label :Title %><br>
+    <%= form.text_field :Title %>
+  </div>
+
+  <div>
+    <%= form.label :Description %><br>
+    <%= form.text_area :Description %>
+  </div>
+
+  <div>
+    <%= form.label :Status %><br>
+    <%= form.text_field :Status %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+
+<% end %>
